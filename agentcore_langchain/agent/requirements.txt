@@ -1,0 +1,12 @@
+bedrock-agentcore
+aws-opentelemetry-distro
+langchain
+langgraph
+langchain-aws[tools]
+langgraph-checkpoint-aws
+langchain-mcp-adapters
+# Instrumentation so AgentCore Evaluations can read LangChain/LangGraph traces.
+# On AgentCore Runtime (ADOT) adding the library is enough; no code needed.
+opentelemetry-instrumentation-langchain>=0.55.0
+# Dev-only fallback for gateway auth (see gateway_tools.py). Not needed when using Outbound Auth:
+# bedrock-agentcore-starter-toolkit
